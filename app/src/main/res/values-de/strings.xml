@@ -1,12 +1,12 @@
 <resources>
     <!-- region Errors -->
     <string name="reopen_lesson_error">Datensatz der geöffneten Lektion kann nicht automatisch
-        aktualisiert werden! Bitte manuel Lektion erneut öffnen.</string>
+        aktualisiert werden! Bitte manuell Lektion erneut öffnen.</string>
     <string name="number_format_error">Bitte nur Ziffern eingeben</string>
     <string name="load_card_data_error">Fehler beim Laden der Karte!</string>
     <string name="no_lesson_found">Keine Lektion gefunden…</string>
-    <string name="error_importflashcardfile_directory">Auf SD-Karte kann nicht zugegriffen werden</string>
-    <string name="error_filename_not_pauker">Datei ist nicht kompatibel (.pau.gz)</string>
+    <string name="error_importflashcardfile_directory">Auf die SD-Karte kann nicht zugegriffen werden</string>
+    <string name="error_filename_not_pauker">Datei ist nicht kompatibel</string>
     <string name="error_reading_from_xml">Datei ist ungültig oder beschädigt</string>
     <string name="saving_error">Fehler beim Speichern der Lektion</string>
     <string name="error_synchronizing">Synchronisation nicht möglich</string>
@@ -35,14 +35,14 @@
     <string name="expired">Abgelaufen</string>
     <string name="sum">Summe</string>
     <string name="untrained">Ungelernt</string>
-    <string name="ustm_timer_paused">USTM \"Pausiert\"</string>
-    <string name="stm_timer_paused">STM \"Pausiert\"</string>
+    <string name="ustm_timer_paused">UKZG \"Pausiert\"</string>
+    <string name="stm_timer_paused">KZG \"Pausiert\"</string>
     <string name="ustm">UKZG</string>
     <string name="stm">KZG</string>
     <string name="stack">Stapel</string>
     <string name="card_added">Karte hinzugefügt</string>
     <string name="learncards_show_hint">Versuchen Sie sich an die Rückseite dieser Karte zu erinnern!</string>
-    <string name="info_text_hint">Beschreibung der Lektion (LongTap zum Editieren)</string>
+    <string name="info_text_hint">Beschreibung der Lektion</string>
     <string name="next_expire_date">Nächstes Ablaufdatum:</string>
     <string name="nothing_learned_yet">Noch nichts gelernt!</string>
     <string name="not_learned_yet">Noch nicht gelernt!</string>
@@ -53,12 +53,10 @@
     <string name="expire_at">Läuft ab am:</string>
     <string name="expired_at">Abgelaufen am:</string>
     <string name="synchronizing">Synchronisation…</string>
-    <string name="write_permission_rational_message">Wenn du die Berechtigung nicht gibtst,
+    <string name="write_permission_rational_message">Wenn du die Berechtigung nicht gibst,
         kannst du keine Lektion öffnen!</string>
     <string name="write_permission_info_message">Um Lektionen öffnen und speichern zu können,
-        benötigt MobilePauker++ die Berechtigung Dateien auf dem Speicher speichern zu dürfen.</string>
-    <string name="learncards_repeat_ustm">Zeit das Ultrakurzzeit-Gedächtnis zu wiederholen</string>
-    <string name="learncards_repeat_stm">Zeit das Kurzzeit-Gedächtnis zu wiederholen</string>
+        benötigt Mobile Pauker++ die Berechtigung auf dem Speicher zugreifen zu dürfen.</string>
     <string name="learncards_waiting_stm_timer">Warten auf den Timer vom Kurzzeit-Gedächtnis</string>
     <string name="learncards_finished_learning">Lernen beendet</string>
     <string name="saving_success">Datei gespeichert</string>
